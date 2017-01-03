@@ -1,7 +1,7 @@
 ## 相关官方文档：[查询门店列表](https://mp.weixin.qq.com/wiki?id=mp1445241432&lang=zh_CN)和[获取地理位置接口](https://mp.weixin.qq.com/wiki?id=mp1445241432&lang=zh_CN)
 
 ## 门店请求说明
-* AJAX请求返回的xhr.responseText：[查询门店列表](https://mp.weixin.qq.com/wiki?id=mp1445241432&lang=zh_CN)接口返回值中```business_list```数组的json格式字符串。
+* AJAX请求返回的xhr.responseText是：[查询门店列表](https://mp.weixin.qq.com/wiki?id=mp1445241432&lang=zh_CN)接口返回值中```business_list```数组的json格式字符串。
 * 微信的该接口默认每次查询20个门店，如果你的门店多于20个，应确保这里请求到所有门店组成的```business_list```
 
 ## 误差
