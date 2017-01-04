@@ -1,12 +1,12 @@
 ## 相关官方文档：[查询门店列表](https://mp.weixin.qq.com/wiki?id=mp1445241432&lang=zh_CN)和[获取地理位置接口](https://mp.weixin.qq.com/wiki?id=mp1445241432&lang=zh_CN)
 
 ## 实现功能
-* 如果用户同意获取位置信息，获取其坐标，计算与各个门店之间的距离，并由远及近对门店排序
+* 如果用户同意获取位置信息，获取其坐标，计算与各个门店之间的距离，并由近及远对门店排序
 * 根据配送范围的多边形来判断用户当前是否在其内
 
 
 ## 使用方法
-1. 在```index.php```中微信公众号```APPID```和```APPSECRET```，并编写页面代码
+1. 在```index.php```中填写微信公众号```APPID```和```APPSECRET```，并编写页面代码
 2. 在```location_list.js```改写（填写）如下内容：
   * AJAX请求门店列表的url，赋值给变量```sBusinessListAJAXUrl```
   * 指示配送范围的多边形顶点经度和纬度坐标，赋值给变量```aPolygonX```和```aPolygonY```
